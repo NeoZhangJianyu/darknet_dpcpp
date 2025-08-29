@@ -1,0 +1,116 @@
+---
+MainSourceFile:  '/home/jianyuzh/ws/darknet/darknet_pj_auto/dpcpp_out/include/darknet.h'
+Replacements:
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          40
+    Length:          0
+    ReplacementText: '#include <CL/sycl.hpp>
+#include <dpct/dpct.hpp>
+'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          119
+    Length:          0
+    ReplacementText: '
+#include <oneapi/mkl.hpp>
+#include <oneapi/mkl/rng/device.hpp>
+
+#include <oneapi/mkl.hpp>
+#include <dpct/blas_utils.hpp>
+'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          159
+    Length:          26
+    ReplacementText: ''
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          189
+    Length:          20
+    ReplacementText: ''
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          213
+    Length:          23
+    ReplacementText: ''
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          398
+    Length:          0
+    ReplacementText: ' dpct_type_6da9f4'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          498
+    Length:          0
+    ReplacementText: ' dpct_type_db918c'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          1419
+    Length:          0
+    ReplacementText: ' dpct_type_7b965c'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          9051
+    Length:          0
+    ReplacementText: ' dpct_type_4e0648'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          9185
+    Length:          0
+    ReplacementText: ' dpct_type_3f928e'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          9262
+    Length:          0
+    ReplacementText: ' dpct_type_9803f5'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          9528
+    Length:          0
+    ReplacementText: ' dpct_type_445167'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+  - FilePath:        '/home/jianyuzh/ws/darknet/darknet_pj_auto/include/darknet.h'
+    Offset:          10477
+    Length:          0
+    ReplacementText: ' dpct_type_1984e4'
+    ConstantFlag:    ''
+    ConstantOffset:  0
+    InitStr:         ''
+    NewHostVarName:  ''
+...
